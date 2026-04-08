@@ -11,7 +11,6 @@ package Vista;
 import java.util.Scanner;
 
 public class VistaEstudiante {
-
     private Scanner sc = new Scanner(System.in);
 
     public int leerOpcion() {
@@ -50,8 +49,20 @@ public class VistaEstudiante {
         return Double.parseDouble(sc.next().replace(",", "."));
     }
 
+    // 🔹 Polimorfismo: mostrar sobrecargado
     public void mostrar(String mensaje) {
         System.out.println(mensaje);
     }
-}
 
+    public void mostrar(int numero) {
+        System.out.println(numero);
+    }
+
+    public void mostrar(double numero) {
+        System.out.println(numero);
+    }
+
+    public void mostrar(Object obj) {
+        System.out.println(obj);
+    }
+}

@@ -11,7 +11,6 @@ package Modelo;
 import java.util.ArrayList;
 
 public class Curso {
-
     private ArrayList<Estudiante> lista = new ArrayList<>();
 
     public void agregarEstudiante(Estudiante e) {
@@ -24,14 +23,9 @@ public class Curso {
 
     // Ordenamiento burbuja ascendente
     public void ordenarPorDefinitiva() {
-
         for (int i = 0; i < lista.size() - 1; i++) {
-
             for (int j = 0; j < lista.size() - 1 - i; j++) {
-
-                if (lista.get(j).calcularDefinitiva() >
-                        lista.get(j + 1).calcularDefinitiva()) {
-
+                if (lista.get(j).calcularDefinitiva() > lista.get(j + 1).calcularDefinitiva()) {
                     Estudiante temp = lista.get(j);
                     lista.set(j, lista.get(j + 1));
                     lista.set(j + 1, temp);
@@ -41,28 +35,21 @@ public class Curso {
     }
 
     public void incrementarDesarrollo(double incremento) {
-
         for (Estudiante e : lista) {
-
             double nueva = e.getNotaDesarrollo() + incremento;
-
             if (nueva > 5.0) {
                 nueva = 5.0;
             }
-
             e.setNotaDesarrollo(nueva);
         }
     }
 
     public Estudiante buscarPorCodigo(int codigo) {
-
         for (Estudiante e : lista) {
             if (e.getCodigo() == codigo) {
                 return e;
             }
         }
-
         return null;
     }
 }
-
